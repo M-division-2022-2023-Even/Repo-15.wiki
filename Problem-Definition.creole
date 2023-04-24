@@ -1,0 +1,77 @@
+##  Need Statement:
+
+ A processing and packaging industry requires a machine which sorts marbles of different colors.  Due to lack of skilled labor and increasing cost and to enhance productivity this machine is needed.
+
+
+
+|Sl.no.|     Questions    |   Answer  |objective|function|constraint|
+|1     |Which material is being used to sort?| Marbles| |  |  Yes |
+|2|With what speed the marbles sorted?|Fast|Yes|  |  |
+|3|Sorting method?|By color|||Yes |
+|4|Which all colors of marbles are sorted?|Blue,Red,Green,Yellow| ||Yes |
+|5|What is the size of the marbles?|2 cm diameter|||Yes|
+|6|Should the machine be automatic or semiautomatic?|Automatic|Yes|||
+|7|What is the budget?|4000 Rs|||Yes|
+|8|Is it portable?|Yes|Yes|||
+|9|Should it store the marbles?|Yes||Yes||
+|10|Usability?|User friendly|Yes|||
+|11|Donyou want to indicate after sorting?|yes||Yes||
+|12|Weight of the machine?|4 kg|||Yes|
+|13|What the function of the machine?|Sorting||Yes||
+|14|Do you want insulated body?|yes|Yes|||
+|15|Do you want indication after sorting?|yes||Yes||
+|16|How many cycles should the machine complete on one go?|5 cycles||||
+|17|Should the machine indicate when the input capacity is full?|yes||||
+|18|Should it be of less maintenance?|yes||||
+|19|What type of product should it sort?|Gooseberries||||
+|20|How many types or size should it sort?|it should sort into small, meduim, large sizes||||
+|21|should it count the gooseberries sorted in each size?|yes||||
+
+*1.1 Identifying client's objectives*
+
+
+|Sl.no.| Objectives|
+|1|Portable|
+|2|Durable|
+|3|Opaque|
+|4|User friendly|
+|5| automatic|
+
+
+*Problem definition version 1.1*
+Design an opaque, automatic gooseberries sorting machine which is portable, durable and sorts gooseberries efficiently in user friendly manner.   
+
+
+*1.2 Identifying constraints*    
+
+
+
+|S.no.| constraints|
+|1|Machine should not be heavy|
+|2|Dimensions 2 cubic ft|
+|3|Input capacity 0.5kg|
+|4|Budget is 4000rupees|
+|5|working hours is 3-4 hours|
+|6|cycles in one go without glitch should be 5|   
+
+
+*problem definition 1.2*    
+
+Design an opaque, automatic gooseberries sorting machine which is portable, durable and sorts gooseberries efficiently in user friendly manner. It should be made in the budget amount of rupees 4000, should not exceed the dimensions of 2ft*2ft*2ft, should have an input capacity of 0.5 kg. It should work for 3-4 hours and complete 5 cycles in one go without glitch.   
+
+
+*1.3 Establish functions*   
+
+
+|sno|Functions|
+|1|Machine should sort Gooseberries|
+|2|It should sort into large, medium, small size |
+|3| indication on switching|
+|4|Counting the number gooseberries fallen in each container through sensor|
+|5|Displaying the number of gooseberries in each container|
+|6|Indication after completion of each cycle|
+|7|Indication on switching off|
+
+*Problem definition 1.3*   
+
+Design an automatic and opaque sorting machine which is portable, durable and sorts gooseberries efficiently in  user friendly manner. It should be made in the budget amount of rupees 4000, should not exceed the dimensions of 2ft*2ft*2ft; have an input capacity of 0.5 kg. It should work for 3-4 hours and complete 5 cycles in one go without glitch. The machine should indicate on switching on and off; should be capable of sorting gooseberries in sizes small, medium and large size and indicate at the end of each cycle. It should also count the number of gooseberries sorted in each size and display it on the container through a digital display with the help 0f a sensor. It should also indicate after switching off of the machine.
