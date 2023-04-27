@@ -1,0 +1,7 @@
+# Team Information
+
+|SL.NO | Name of the student | Roll No| USN|
+| 1    |Sudeep Aski          | 1305   |01FE22BCS193|
+|2| Nandan Chillal| 1328 |01FE22BCS217  |
+|4|Shreya V S|1365|01FE22BEC071|
+|3| Rakshita Neeralkatti | 1368|01FE22BEC074|
