@@ -12,30 +12,29 @@
 |5|What is the size of the marbles?|2 cm diameter|||Yes|
 |6|Should the machine be automatic or semiautomatic?|Automatic|Yes|||
 |7|What is the budget?|4000 Rs|||Yes|
-|8|Is it portable?|Yes|Yes|||
+|8|cost of the machine|low cost|Yes|||
 |9|Should it store the marbles?|Yes||Yes||
 |10|Usability?|User friendly|Yes|||
-|11|Donyou want to indicate after sorting?|yes||Yes||
+|11|Do you want to indicate after sorting?|yes||Yes||
 |12|Weight of the machine?|4 kg|||Yes|
 |13|What the function of the machine?|Sorting||Yes||
-|14|Do you want insulated body?|yes|Yes|||
-|15|Do you want indication after sorting?|yes||Yes||
-|16|How many cycles should the machine complete on one go?|5 cycles||||
-|17|Should the machine indicate when the input capacity is full?|yes||||
-|18|Should it be of less maintenance?|yes||||
-|19|What type of product should it sort?|Gooseberries||||
-|20|How many types or size should it sort?|it should sort into small, meduim, large sizes||||
-|21|should it count the gooseberries sorted in each size?|yes||||
+|14|Use of materials|Standard parts|Yes|||
+|15|Is the machine portable?|yes|yes|||
+|16|Indication after when the machine ON/OFF|yes||yes||
+|17|Should it hold the marble|yes||yes||
+|18|Should it count the marble?|yes||yes||
+|19|Is the marble movable?|yes||yes||
 
 *1.1 Identifying client's objectives*
 
 
 |Sl.no.| Objectives|
 |1|Portable|
-|2|Durable|
-|3|Opaque|
+|2|Fast sorting|
+|3|Low cast|
 |4|User friendly|
 |5| automatic|
+|6|Use of standard parts|
 
 
 *Problem definition version 1.1*
@@ -47,12 +46,12 @@ Design an opaque, automatic gooseberries sorting machine which is portable, dura
 
 
 |S.no.| constraints|
-|1|Machine should not be heavy|
-|2|Dimensions 2 cubic ft|
-|3|Input capacity 0.5kg|
-|4|Budget is 4000rupees|
-|5|working hours is 3-4 hours|
-|6|cycles in one go without glitch should be 5|   
+|1|Material used to sort= marbles|
+|2|Budget 4000Rs|
+|3|sorting method by color|
+|4|Color of marbles Blue,Red,Green,Yellow|
+|5|Size of the marbles 2cm diameter|
+|6|Weight of the machine 4kg|   
 
 
 *problem definition 1.2*    
@@ -64,13 +63,12 @@ Design an opaque, automatic gooseberries sorting machine which is portable, dura
 
 
 |sno|Functions|
-|1|Machine should sort Gooseberries|
-|2|It should sort into large, medium, small size |
-|3| indication on switching|
-|4|Counting the number gooseberries fallen in each container through sensor|
-|5|Displaying the number of gooseberries in each container|
-|6|Indication after completion of each cycle|
-|7|Indication on switching off|
+|1|Machine should sort marbles|
+|2| it should store the marbles |
+|3| indication after sorting|
+|4|It should count the marble|
+|5|Marble should be movable|
+|6|Indication after switching ON/OFF |
 
 *Problem definition 1.3*   
 
