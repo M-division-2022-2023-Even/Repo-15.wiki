@@ -38,8 +38,7 @@
 
 
 *Problem definition version 1.1*
-Design an opaque, automatic gooseberries sorting machine which is portable, durable and sorts gooseberries efficiently in user friendly manner.   
-
+Design an portable, fast sorting having low cost sorting machine which is portable, automatic and user friendly made up of standard materials. 
 
 *1.2 Identifying constraints*    
 
@@ -72,4 +71,3 @@ Design an opaque, automatic gooseberries sorting machine which is portable, dura
 
 *Problem definition 1.3*   
 
-Design an automatic and opaque sorting machine which is portable, durable and sorts gooseberries efficiently in  user friendly manner. It should be made in the budget amount of rupees 4000, should not exceed the dimensions of 2ft*2ft*2ft; have an input capacity of 0.5 kg. It should work for 3-4 hours and complete 5 cycles in one go without glitch. The machine should indicate on switching on and off; should be capable of sorting gooseberries in sizes small, medium and large size and indicate at the end of each cycle. It should also count the number of gooseberries sorted in each size and display it on the container through a digital display with the help 0f a sensor. It should also indicate after switching off of the machine.
