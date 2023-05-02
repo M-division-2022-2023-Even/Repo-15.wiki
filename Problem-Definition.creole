@@ -55,8 +55,7 @@ Design an portable, fast sorting having low cost sorting machine which is portab
 
 *problem definition 1.2*    
 
-Design an opaque, automatic gooseberries sorting machine which is portable, durable and sorts gooseberries efficiently in user friendly manner. It should be made in the budget amount of rupees 4000, should not exceed the dimensions of 2ft*2ft*2ft, should have an input capacity of 0.5 kg. It should work for 3-4 hours and complete 5 cycles in one go without glitch.   
-
+Design an  automatic marbles sorting machine which sorts by color that is blue,red,green and yellow. It should be made in the budget amount of rupees 4000, should not exceed the weight of 4 kg and sorts marbles of diameter 2cm.
 
 *1.3 Establish functions*   
 
@@ -71,3 +70,4 @@ Design an opaque, automatic gooseberries sorting machine which is portable, dura
 
 *Problem definition 1.3*   
 
+Design an automatic and fast sorting machine which is portable, low cost and sorts marbles of different colors efficiently in user friendly manner.  The machine should indicate switching on and off, should be capable of sorting marbles of size 2cm in diameter. The sorting should be based on the color of the marble and It should also count the number of marbles sorted in different color. The sorted marbles should be stored in the separate container when the unsorted marbles are stored in container before the sorting process is executed. The marbles are sorted with the help of sensors and machineries.
