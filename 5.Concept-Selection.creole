@@ -1,0 +1,12 @@
+# Establish functions
+
+|sl.no.| Functions from user perspective|Functions from designer perspective|
+|1|sort the marbles|Dispense the marble|
+|2||sense the marble|
+|3||Indication ON and OFF|
+|4||Stored mixed marbles|
+|5||store sorted marbles|
+|6||Move the marbles|
+|7||Indication after sensing|
+
+
