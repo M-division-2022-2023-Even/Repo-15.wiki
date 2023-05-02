@@ -25,6 +25,7 @@ Bring the two ends of the conveyor belts closer and glue them together using dou
 
 
 # pertinent information 2
+## DIY ARDUINO COLOR SORTER
 Design
 All we need for this [Arduino project](https://howtomechatronics.com/arduino-projects/) is one color sensor (TCS3200) and two hobbyist servo motors, which makes this project quite simple but yet very fun to build it. In the first place, using the Solidworks 3D modeling software I made the design of the color sorter and here’s its working principle:
 
