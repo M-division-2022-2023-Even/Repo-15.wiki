@@ -22,8 +22,7 @@
 |15|Is the machine portable?|yes|yes|||
 |16|Indication after when the machine ON/OFF|yes||yes||
 |17|Should it hold the marble|yes||yes||
-|18|Should it count the marble?|yes||yes||
-|19|Is the marble movable?|yes||yes||
+|18|Is the marble movable?|yes||yes||
 
 *1.1 Identifying client's objectives*
 
@@ -64,10 +63,9 @@ Design an  automatic marbles sorting machine which sorts by color that is blue,r
 |1|Machine should sort marbles|
 |2| it should store the marbles |
 |3| indication after sorting|
-|4|It should count the marble|
-|5|Marble should be movable|
-|6|Indication after switching ON/OFF |
+|4|Marble should be movable|
+|5|Indication after switching ON/OFF |
 
 *Problem definition 1.3*   
 
-Design an automatic and fast sorting machine which is portable, low cost and sorts marbles of different colors efficiently in user friendly manner.  The machine should indicate switching on and off, should be capable of sorting marbles of size 2cm in diameter. The sorting should be based on the color of the marble and It should also count the number of marbles sorted in different color. The sorted marbles should be stored in the separate container when the unsorted marbles are stored in container before the sorting process is executed. The marbles are sorted with the help of sensors and machineries.
+Design an automatic and fast sorting machine which is portable, low cost, having dimension 2*2*2 feet and sorts marbles of different colors efficiently in user friendly manner.  The machine should indicate switching on and off, should be capable of sorting marbles of size 2cm in diameter. The sorting should be based on the color of the marble . The sorted marbles should be stored in the separate container when the unsorted marbles are stored in container before the sorting process is executed. The machine should indicate after switching ON/OFF and it should sort marble with the help of sensors and
