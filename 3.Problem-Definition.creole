@@ -23,6 +23,7 @@
 |16|Indication after when the machine ON/OFF|yes||yes||
 |17|Should it hold the marble|yes||yes||
 |18|Is the marble movable?|yes||yes||
+|19|dimensions of the machine|2ft*2ft*2ft| | |yes|
 
 *1.1 Identifying client's objectives*
 
@@ -49,7 +50,8 @@ Design an portable, fast sorting having low cost sorting machine which is portab
 |3|sorting method by color|
 |4|Color of marbles Blue,Red,Green,Yellow|
 |5|Size of the marbles 2cm diameter|
-|6|Weight of the machine 4kg|   
+|6|Weight of the machine 4kg| 
+|7|Dimensions of the machine 2ft*2ft*2ft|  
 
 
 *problem definition 1.2*    
