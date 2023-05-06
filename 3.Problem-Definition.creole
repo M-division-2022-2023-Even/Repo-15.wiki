@@ -47,11 +47,10 @@ Design an portable, fast sorting having low cost sorting machine which is portab
 |S.no.| constraints|
 |1|Material used to sort= marbles|
 |2|Budget 4000Rs|
-|3|Sorting method by color|
-|4|Color of marbles Blue,Red,Green,Yellow|
-|5|Size of the marbles 2cm diameter|
-|6|Weight of the machine 4kg| 
-|7|Dimensions of the machine 2ft*2ft*2ft|  
+|3|Color of marbles Blue,Red,Green,Yellow|
+|4|Size of the marbles 2cm diameter|
+|5|Weight of the machine 4kg| 
+|6|Dimensions of the machine 2ft*2ft*2ft|  
 
 
 *problem definition 1.2*    
